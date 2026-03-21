@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CombiFood - Combinaisons Alimentaires Dr Oussedik</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>CombiFood</h1>
+            <p class="subtitle">Creatrice de recettes basee sur les combinaisons alimentaires du Dr Kahina Oussedik</p>
+        </div>
+    </header>
+
+    <nav>
+        <div class="container nav-links">
+            <a href="#method" class="nav-link active" data-section="method">La Methode</a>
+            <a href="#recipe-builder" class="nav-link" data-section="recipe-builder">Creer une Recette</a>
+            <a href="#my-recipes" class="nav-link" data-section="my-recipes">Mes Recettes</a>
+            <a href="#suggestions" class="nav-link" data-section="suggestions">Suggestions</a>
+        </div>
+    </nav>
+
+    <main class="container">
+        <!-- Section: La Methode -->
+        <section id="method" class="section active">
+            <h2>Les 4 Familles d'Aliments</h2>
+            <p class="intro">Selon le Dr Kahina Oussedik, biochimiste specialisee en nutrition, la cle d'une bonne digestion et d'un microbiote sain repose sur les bonnes combinaisons alimentaires. Les aliments sont classes en 4 familles selon les reactions chimiques qu'ils declenchent dans le systeme digestif.</p>
+
+            <div class="families-grid">
+                <div class="family-card family-proteins">
+                    <div class="family-icon">&#129385;</div>
+                    <h3>Proteines Animales</h3>
+                    <p>Necessitent un milieu tres acide (pH 2-3) et l'enzyme pepsine pour etre digerees.</p>
+                    <ul>
+                        <li>Viandes (boeuf, poulet, agneau...)</li>
+                        <li>Poissons et fruits de mer</li>
+                        <li>Charcuteries</li>
+                    </ul>
+                </div>
+
+                <div class="family-card family-starches">
+                    <div class="family-icon">&#127838;</div>
+                    <h3>Amidons</h3>
+                    <p>Digestion lente en milieu peu acide (pH 5-5.8) grace a la ptyaline.</p>
+                    <div class="starch-sub">
+                        <strong>Complexes :</strong>
+                        <ul>
+                            <li>Cereales (riz, ble, avoine...)</li>
+                            <li>Legumineuses (lentilles, pois chiches...)</li>
+                            <li>Pommes de terre</li>
+                            <li>Pain, pates</li>
+                        </ul>
+                    </div>
+                    <div class="starch-sub">
+                        <strong>Legers :</strong>
+                        <ul>
+                            <li>Patates douces, carottes</li>
+                            <li>Betteraves, petits pois</li>
+                            <li>Potiron, courges</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="family-card family-acids">
+                    <div class="family-icon">&#127819;</div>
+                    <h3>Acides</h3>
+                    <p>Digestion rapide en milieu acide. Definis par leur pH, pas leur gout.</p>
+                    <ul>
+                        <li>Fruits crus (agrumes, baies, pommes...)</li>
+                        <li>Fruits seches</li>
+                        <li>Vinaigre, citron</li>
+                        <li>Vin blanc, boissons gazeuses</li>
+                        <li>Sirops, sodas</li>
+                    </ul>
+                </div>
+
+                <div class="family-card family-neutral">
+                    <div class="family-icon">&#129388;</div>
+                    <h3>Neutres</h3>
+                    <p>Ne creent pas de reaction acide ou alcaline. S'associent avec tout !</p>
+                    <ul>
+                        <li>Oeufs, fromages, produits laitiers</li>
+                        <li>Oleagineux (noix, amandes...)</li>
+                        <li>Legumes verts (sans amidon)</li>
+                        <li>Avocat, tomate, soja</li>
+                        <li>Fruits cuits</li>
+                        <li>Beurre, huiles</li>
+                    </ul>
+                </div>
+            </div>
+
+            <h2 class="mt-2">Regles de Combinaisons</h2>
+            <div class="rules-grid">
+                <div class="rule-card rule-good">
+                    <h4>Bonnes Associations</h4>
+                    <ul>
+                        <li><span class="badge badge-proteins">Proteines</span> + <span class="badge badge-neutral">Neutres</span></li>
+                        <li><span class="badge badge-starches">Amidons</span> + <span class="badge badge-neutral">Neutres</span></li>
+                        <li><span class="badge badge-acids">Acides</span> + <span class="badge badge-neutral">Neutres</span></li>
+                        <li><span class="badge badge-proteins">Proteines</span> + <span class="badge badge-acids">Acides</span></li>
+                        <li><span class="badge badge-starches">Amidons Legers</span> + <span class="badge badge-starches">Amidons Complexes</span></li>
+                    </ul>
+                </div>
+                <div class="rule-card rule-bad">
+                    <h4>Mauvaises Associations</h4>
+                    <ul>
+                        <li><span class="badge badge-starches">Amidons</span> + <span class="badge badge-acids">Acides</span> <strong>La pire !</strong></li>
+                        <li><span class="badge badge-proteins">Proteines</span> + <span class="badge badge-starches">Amidons Complexes</span></li>
+                    </ul>
+                    <p class="rule-explanation">Les amidons necessitent un milieu peu acide (pH 5-5.8) pour etre digeres par la ptyaline. Les acides perturbent ce processus et provoquent fermentation et ballonnements.</p>
+                </div>
+            </div>
+
+            <div class="microbiote-tip">
+                <h3>Conseils Microbiote du Dr Oussedik</h3>
+                <ul>
+                    <li>Eviter les produits transformes et les sucres industriels</li>
+                    <li>Privilegier une alimentation diversifiee</li>
+                    <li>Faire des cures de yaourts de brebis ou chevre (riches en probiotiques)</li>
+                    <li>Respecter les combinaisons pour ne pas fragiliser le microbiote</li>
+                    <li>Un microbiote equilibre renforce le systeme immunitaire</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Section: Recipe Builder -->
+        <section id="recipe-builder" class="section">
+            <h2>Creer une Recette</h2>
+
+            <div class="recipe-form">
+                <div class="form-group">
+                    <label for="recipe-name">Nom de la recette</label>
+                    <input type="text" id="recipe-name" placeholder="Ex: Salade mediterraneenne...">
+                </div>
+
+                <div class="form-group">
+                    <label for="recipe-meal">Type de repas</label>
+                    <select id="recipe-meal">
+                        <option value="petit-dejeuner">Petit-dejeuner</option>
+                        <option value="dejeuner" selected>Dejeuner</option>
+                        <option value="diner">Diner</option>
+                        <option value="collation">Collation</option>
+                    </select>
+                </div>
+
+                <div class="builder-layout">
+                    <div class="ingredients-panel">
+                        <h3>Choisir les Ingredients</h3>
+                        <div class="search-box">
+                            <input type="text" id="ingredient-search" placeholder="Rechercher un ingredient...">
+                        </div>
+                        <div class="family-filter">
+                            <button class="filter-btn active" data-filter="all">Tous</button>
+                            <button class="filter-btn" data-filter="proteins">Proteines</button>
+                            <button class="filter-btn" data-filter="starches">Amidons</button>
+                            <button class="filter-btn" data-filter="acids">Acides</button>
+                            <button class="filter-btn" data-filter="neutral">Neutres</button>
+                        </div>
+                        <div id="ingredients-list" class="ingredients-list"></div>
+                    </div>
+
+                    <div class="recipe-panel">
+                        <h3>Ma Recette</h3>
+                        <div id="compatibility-indicator" class="compatibility-indicator">
+                            <span class="compat-icon">&#9898;</span>
+                            <span class="compat-text">Ajoutez des ingredients pour commencer</span>
+                        </div>
+                        <div id="selected-ingredients" class="selected-ingredients">
+                            <p class="empty-message">Cliquez sur des ingredients pour les ajouter</p>
+                        </div>
+                        <div id="combination-warnings" class="combination-warnings"></div>
+                        <div id="digestion-score" class="digestion-score" style="display:none">
+                            <h4>Score Digestion</h4>
+                            <div class="score-bar">
+                                <div class="score-fill" id="score-fill"></div>
+                            </div>
+                            <p id="score-text"></p>
+                        </div>
+                        <div class="recipe-actions">
+                            <button id="save-recipe" class="btn btn-primary" disabled>Sauvegarder la Recette</button>
+                            <button id="clear-recipe" class="btn btn-secondary">Tout Effacer</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section: My Recipes -->
+        <section id="my-recipes" class="section">
+            <h2>Mes Recettes</h2>
+            <div id="saved-recipes" class="saved-recipes">
+                <p class="empty-message">Aucune recette sauvegardee. Creez votre premiere recette !</p>
+            </div>
+        </section>
+
+        <!-- Section: Suggestions -->
+        <section id="suggestions" class="section">
+            <h2>Suggestions de Recettes</h2>
+            <p class="intro">Des idees de recettes respectant les bonnes combinaisons alimentaires du Dr Oussedik.</p>
+            <div id="suggestions-list" class="suggestions-grid"></div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>Inspire par les travaux du Dr Kahina Oussedik - <em>La Magie de la Digestion</em> &amp; <em>Le Pouvoir Extraordinaire des Combinaisons Alimentaires</em></p>
+            <p class="disclaimer">Cette application est a titre informatif. Consultez un professionnel de sante pour un avis personalise.</p>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
